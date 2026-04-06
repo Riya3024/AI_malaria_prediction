@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+numpy
+scikit-learn
+torch
+torchvision
+pillow
+prophet
+streamlit
+plotly
+requests

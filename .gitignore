@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.db
+*.pkl
+*.pth
+.env
+# Treat PDFs as binary
+*.pdf binary
+
+# Keep Python files consistent
+*.py text eol=lf
+
+backend/reports/
+uploads/
+datasets/
+*.db
+*.pdf
